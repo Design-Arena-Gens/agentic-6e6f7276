@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b1021;
+  --fg: #e6edf3;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background: radial-gradient(1200px 800px at 10% 10%, #0e1732, var(--bg)),
+    radial-gradient(900px 900px at 90% 30%, #12204b, transparent),
+    radial-gradient(700px 700px at 50% 80%, #101a3b, transparent);
+  color: var(--fg);
+}
+
+.button-primary {
+  @apply px-4 py-2 rounded-md bg-indigo-600 hover:bg-indigo-500 active:bg-indigo-700 disabled:opacity-50 disabled:cursor-not-allowed transition-colors font-medium;
+}
+
+.input-field {
+  @apply w-full px-3 py-2 rounded-md bg-white/5 border border-white/10 focus:outline-none focus:ring-2 focus:ring-indigo-500;
+}
